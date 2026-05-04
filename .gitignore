@@ -1,0 +1,15 @@
+
+*.o
+*.out
+*.class
+
+
+*.mips
+
+
+Thumbs.db
+.DS_Store
+
+
+*.pdf
+*.docx
